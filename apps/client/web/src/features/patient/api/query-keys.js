@@ -1,0 +1,21 @@
+/** TanStack Query keys for the patient area; invalidate `patientKeys.all` on logout. */
+export const patientKeys = {
+  all: ['patient'],
+  catalog: () => ['patient', 'catalog'],
+  professions: () => ['patient', 'catalog', 'professions'],
+  serviceTypes: () => ['patient', 'catalog', 'service-types'],
+  categories: () => ['patient', 'catalog', 'categories'],
+  services: (query) => ['patient', 'services', query],
+  service: (id) => ['patient', 'services', id],
+  publicProvider: (id) => ['patient', 'providers', id],
+  visits: () => ['patient', 'visits'],
+  visit: (id) => ['patient', 'visits', id],
+  requests: () => ['patient', 'requests'],
+  request: (id) => ['patient', 'requests', id],
+  bookings: () => ['patient', 'bookings'],
+  booking: (id) => ['patient', 'bookings', id],
+  profile: () => ['patient', 'profile'],
+  verification: () => ['patient', 'verification'],
+  requirements: () => ['patient', 'documents', 'requirements'],
+  notifications: () => ['patient', 'notifications'],
+};

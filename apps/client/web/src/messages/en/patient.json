@@ -1,0 +1,470 @@
+{
+  "nav": {
+    "label": "Main navigation",
+    "skip": "Skip to content",
+    "collapse": "Collapse sidebar",
+    "expand": "Expand sidebar",
+    "accountGroup": "Your account",
+    "unreadCount": "{count} unread",
+    "items": {
+      "home": "Home",
+      "requests": "Requests",
+      "bookings": "Bookings",
+      "services": "Services",
+      "profile": "Profile",
+      "notifications": "Alerts",
+      "dashboard": "Home"
+    },
+    "menu": "Open menu",
+    "close": "Close menu",
+    "unread": "{count, plural, one {# new notification} other {# new notifications}}",
+    "brand": "Tabibi Go",
+    "main": "Main",
+    "tagline": "Home care · Egypt",
+    "language": "Language",
+    "theme": "Appearance",
+    "sub": {
+      "open": "Open requests",
+      "offers": "Offers",
+      "past": "Past requests",
+      "upcoming": "Upcoming",
+      "completed": "Completed"
+    }
+  },
+  "account": {
+    "open": "Account menu",
+    "profile": "Profile"
+  },
+  "status": {
+    "request": {
+      "open": "Open",
+      "assigned": "Assigned",
+      "cancelled": "Cancelled",
+      "expired": "Expired"
+    },
+    "visit": {
+      "pending": "Awaiting provider",
+      "accepted": "Accepted",
+      "confirmed": "Confirmed",
+      "in_progress": "In progress",
+      "completed": "Completed",
+      "rejected": "Declined",
+      "cancelled": "Cancelled"
+    },
+    "offer": {
+      "accepted": "Accepted",
+      "rejected": "Declined",
+      "withdrawn": "Withdrawn",
+      "sent": "Offer",
+      "locked": "Locked"
+    },
+    "identity": {
+      "none": "Not verified",
+      "pending": "Under review",
+      "verified": "Verified",
+      "rejected": "Rejected"
+    }
+  },
+  "common": {
+    "loading": "Loading…",
+    "errorTitle": "Couldn't load this",
+    "errorBody": "Try again in a moment.",
+    "retry": "Try again",
+    "save": "Save",
+    "saving": "Saving…",
+    "cancel": "Cancel",
+    "back": "Back",
+    "next": "Next",
+    "previous": "Previous",
+    "confirm": "Confirm",
+    "close": "Close",
+    "optional": "optional",
+    "search": "Search",
+    "filters": "Filters",
+    "clear": "Clear",
+    "all": "All",
+    "seeAll": "See all",
+    "none": "None",
+    "price": "Price",
+    "duration": "Duration",
+    "provider": "Provider",
+    "address": "Address",
+    "governorate": "Governorate",
+    "city": "City",
+    "street": "Street",
+    "notes": "Notes",
+    "reason": "Reason",
+    "scheduledFor": "Scheduled for",
+    "offersCount": "{count} offers",
+    "newRequest": "Post a care request",
+    "newBooking": "Book a visit",
+    "browseServices": "Browse services",
+    "viewDetails": "Details",
+    "emptyTitle": "Nothing here yet",
+    "emptyBody": "Start from the available services.",
+    "minutes": "{count} min",
+    "resultsCount": "{count} services",
+    "page": "Page {page} of {pages}"
+  },
+  "services": {
+    "title": "Available services",
+    "subtitle": "Home care from verified providers.",
+    "searchPlaceholder": "Search a service or specialty…",
+    "profession": "Specialty",
+    "category": "Category",
+    "governorate": "Governorate",
+    "allProfessions": "All specialties",
+    "allCategories": "All categories",
+    "allGovernorates": "All governorates",
+    "empty": "No matching services",
+    "emptyBody": "Try a wider search or remove a filter.",
+    "reset": "Clear filters"
+  },
+  "service": {
+    "notFound": "Service not found",
+    "notFoundBody": "It may not be available right now.",
+    "about": "About this service",
+    "areas": "Coverage areas",
+    "providerTitle": "Provider",
+    "book": "Book a visit",
+    "bookHint": "Sign in as a patient to complete the booking.",
+    "durationLabel": "Visit length",
+    "priceLabel": "Visit price",
+    "ratingLabel": "Rating",
+    "reviews": "{count} reviews",
+    "years": "{count} years of experience"
+  },
+  "booking": {
+    "title": "Book a visit",
+    "subtitle": "{service} with {provider}",
+    "stepDateTime": "Date and time",
+    "stepAddress": "Address",
+    "stepReview": "Review and confirm",
+    "date": "Date",
+    "time": "Time",
+    "timeHint": "Pick a future time.",
+    "addressHint": "Where the visit should arrive.",
+    "buildingNumber": "Building",
+    "apartmentNumber": "Apartment",
+    "locationNotes": "Landmark",
+    "notes": "Notes for the provider",
+    "notesHint": "Anything that helps with the visit.",
+    "reviewTitle": "Review the visit",
+    "reviewService": "Service",
+    "reviewProvider": "Provider",
+    "reviewWhen": "When",
+    "reviewAddress": "Address",
+    "reviewPrice": "Price",
+    "submit": "Send the visit request",
+    "submitting": "Sending…",
+    "successTitle": "Request sent",
+    "successBody": "The provider will confirm the time, and you'll be notified when they answer.",
+    "successCta": "View my bookings",
+    "missingService": "Pick a service first",
+    "missingServiceBody": "Go back to the services page and start the booking there.",
+    "completeProfile": "Complete your profile",
+    "notEligibleBody": "Your profile must be complete and your identity verified before booking."
+  },
+  "bookings": {
+    "title": "My bookings",
+    "subtitle": "Your upcoming, active and past visits.",
+    "tabUpcoming": "Upcoming",
+    "tabActive": "Active",
+    "tabPast": "Past",
+    "empty": "No visits here",
+    "emptyBody": "Book a visit from the services page.",
+    "bookingsTitle": "Confirmed bookings",
+    "cancel": "Cancel the visit",
+    "cancelTitle": "Cancel this visit?",
+    "cancelBody": "Tell us why; the provider will see it.",
+    "cancelReason": "Cancellation reason",
+    "cancelConfirm": "Cancel the visit",
+    "cancelled": "The visit was cancelled",
+    "detailTitle": "Visit details",
+    "createdAt": "Requested on",
+    "patientNotes": "Your notes",
+    "cancellationReason": "Cancellation reason",
+    "notFound": "Visit not found",
+    "notFoundBody": "It may be removed, or it isn't yours.",
+    "steps": {
+      "requested": "Requested",
+      "accepted": "Accepted",
+      "inProgress": "In progress",
+      "completed": "Completed"
+    },
+    "proposal": {
+      "title": "The provider proposed a new time",
+      "body": "The provider asked to move this visit. Accept to change the time, or decline to keep the current one.",
+      "current": "Current time",
+      "proposed": "Proposed time",
+      "expiresAt": "Answer before",
+      "accept": "Accept the new time",
+      "decline": "Keep the current time",
+      "accepted": "The visit moved to the new time",
+      "declined": "You kept the current time"
+    }
+  },
+  "requests": {
+    "title": "My requests",
+    "subtitle": "Open care requests that providers answer with offers.",
+    "tabAll": "All",
+    "empty": "No requests",
+    "emptyBody": "Post a care request to receive offers from providers.",
+    "new": "New care request",
+    "budget": "Budget",
+    "preferredFrom": "Preferred time",
+    "expiresAt": "Expires",
+    "detailTitle": "Request details",
+    "offersTitle": "Offers",
+    "offersEmpty": "No offers yet",
+    "offersEmptyBody": "You'll be notified when the first offer arrives.",
+    "accept": "Accept the offer",
+    "acceptTitle": "Accept this offer?",
+    "acceptBody": "A confirmed booking will be created with {provider} for {price}.",
+    "accepted": "Offer accepted and booking created",
+    "cancel": "Cancel the request",
+    "cancelTitle": "Cancel this request?",
+    "cancelBody": "It will stop receiving new offers.",
+    "cancelReason": "Cancellation reason",
+    "cancelConfirm": "Cancel the request",
+    "cancelled": "The request was cancelled",
+    "notFound": "Request not found",
+    "notFoundBody": "It may be expired, or it isn't yours.",
+    "newTitle": "New care request",
+    "newSubtitle": "Describe what you need and let providers send offers.",
+    "serviceType": "Service type",
+    "serviceTypePlaceholder": "Choose a service type",
+    "description": "What you need",
+    "descriptionHint": "Describe the case and what's needed, briefly.",
+    "preferredTime": "Preferred time",
+    "preferredTimeHint": "Must be at least two hours from now.",
+    "budgetLabel": "Budget (EGP)",
+    "budgetHint": "Optional, helps providers send a fitting offer.",
+    "submit": "Post the request",
+    "submitting": "Posting…",
+    "created": "Your request is live",
+    "createdBody": "You'll be notified when offers arrive.",
+    "offerAvailableAt": "Available from",
+    "offerDuration": "Duration",
+    "offerMessage": "Provider's message",
+    "offerPrice": "Price"
+  },
+  "profile": {
+    "title": "Profile",
+    "subtitle": "Your details help the provider reach you safely.",
+    "completeness": "Profile completeness",
+    "identity": "Identity status",
+    "bookingEligible": "Eligible to book",
+    "notEligible": "Not eligible to book yet",
+    "fullName": "Full name",
+    "dateOfBirth": "Date of birth",
+    "gender": "Gender",
+    "male": "Male",
+    "female": "Female",
+    "governorate": "Governorate",
+    "city": "City",
+    "address": "Address",
+    "conditions": "Chronic conditions",
+    "conditionsHint": "Separate with commas.",
+    "allergies": "Allergies",
+    "allergiesHint": "Separate with commas.",
+    "notes": "Health notes",
+    "save": "Save changes",
+    "saved": "Your details are saved",
+    "lockedNote": "Once your identity is verified, name and date of birth can't be changed.",
+    "missingTitle": "Missing fields",
+    "missingBody": "Complete: {fields}",
+    "verifyCta": "Verify your account",
+    "governoratePlaceholder": "Choose governorate",
+    "cityPlaceholder": "Choose district"
+  },
+  "notifications": {
+    "title": "Notifications",
+    "subtitle": "Updates on your requests and visits.",
+    "markAll": "Mark all as read",
+    "empty": "No notifications",
+    "emptyBody": "Updates on your requests and visits will show here.",
+    "unread": "Unread",
+    "read": "Read"
+  },
+  "errors": {
+    "network": "Couldn't reach the server. Check your connection and try again.",
+    "generic": "Something went wrong. Please try again.",
+    "notFound": "Not found.",
+    "unauthorized": "Sign in to continue.",
+    "forbidden": "You don't have permission for this action.",
+    "profileLocked": "Name and date of birth can't change after verification.",
+    "profileIncomplete": "Complete your profile first.",
+    "tooSoon": "That time is too soon; pick a slot at least two hours ahead.",
+    "slotTaken": "That slot is no longer available, pick another time.",
+    "cancelReasonRequired": "Write the cancellation reason.",
+    "addressRequired": "Fill in the governorate, city and street.",
+    "underAge": "The patient must be at least 16 years old.",
+    "offerUnavailable": "That provider cannot confirm this offer right now. Try another offer.",
+    "offerLocked": "This offer has already been accepted and cannot change.",
+    "requiredFields": "Fill in the service type, description and time.",
+    "proposalExpired": "This proposal has expired. The visit stays at its current time.",
+    "load": "We could not load this.",
+    "retry": "Try again",
+    "demoItem": "This is sample data. Actions are not available on it."
+  },
+  "meta": {
+    "dashboard": "Dashboard"
+  },
+  "topbar": {
+    "searchLabel": "Search for a service",
+    "searchPlaceholder": "Search for a service or provider",
+    "postRequest": "Post a care request"
+  },
+  "overview": {
+    "label": "Your account at a glance",
+    "unavailable": "Not available right now",
+    "openRequests": {
+      "title": "Open requests",
+      "sub": "{count} active"
+    },
+    "newOffers": {
+      "title": "New offers",
+      "sub": "{count} waiting"
+    },
+    "upcomingVisits": {
+      "title": "Upcoming visits",
+      "next": "next: {date}",
+      "none": "No visits scheduled"
+    },
+    "unreadMessages": {
+      "title": "Unread messages",
+      "sub": "{count} unread"
+    }
+  },
+  "hero": {
+    "label": "Discover services",
+    "title": "Your home care, organized",
+    "body": "Browse verified nurses and physical therapists, compare transparent EGP offers, and schedule trusted home visits.",
+    "cta": "Browse services",
+    "from": "from {price}",
+    "providers": "{count} verified providers near you in {area}",
+    "area": "Maadi, Cairo"
+  },
+  "activity": {
+    "title": "Recent activity",
+    "hint": "Latest updates",
+    "empty": "No activity yet. Offers and confirmed bookings will show up here."
+  },
+  "visits": {
+    "title": "Previous visits",
+    "hint": "Completed visits",
+    "empty": "No visits yet. Your first one will show up here.",
+    "providerFallback": "Provider",
+    "serviceFallback": "Service",
+    "viewDetails": "View details",
+    "bookAgain": "Book again"
+  },
+  "demo": {
+    "label": "Test data",
+    "hint": "Sample records so you can see the design. They disappear when real data arrives."
+  },
+  "verification": {
+    "title": "Account verification",
+    "subtitle": "Verify your identity and upload the required documents so you can book visits.",
+    "back": "Profile",
+    "openLink": "Verify your account",
+    "state": {
+      "none": "Not verified",
+      "pending": "Under review",
+      "verified": "Verified",
+      "rejected": "Verification rejected"
+    },
+    "stateBody": {
+      "none": "Send a photo of your ID and a selfie, or upload the four required documents.",
+      "pending": "We received your request and it is being reviewed. You will get a notification when it is done.",
+      "verified": "Your identity is verified and you can book.",
+      "rejected": "The request was rejected. Check the reason below and send a new one."
+    },
+    "eligibility": {
+      "title": "Booking eligibility",
+      "yes": "Your account is ready to book.",
+      "no": "Not ready to book yet.",
+      "rule": "Booking opens when your profile is complete and your identity is verified, or all four required documents are approved.",
+      "profileMissing": "Profile fields missing: {fields}",
+      "completeProfile": "Complete your profile"
+    },
+    "docs": {
+      "title": "Required documents",
+      "subtitle": "JPG, PNG or WebP{pdf}, up to 5 MB per file.",
+      "pdfNote": " or PDF",
+      "upload": "Upload",
+      "replace": "Replace",
+      "uploading": "Uploading…",
+      "uploaded": "Document uploaded. It is now under review.",
+      "file": "File: {name}",
+      "reason": "Rejected because: {reason}",
+      "empty": "No documents required."
+    },
+    "docStatus": {
+      "missing": "Not uploaded",
+      "pending_review": "Under review",
+      "approved": "Approved",
+      "rejected": "Rejected"
+    },
+    "docType": {
+      "profile_photo": "Profile photo",
+      "national_id_front": "National ID (front)",
+      "national_id_back": "National ID (back)",
+      "proof_of_address": "Proof of address"
+    },
+    "id": {
+      "title": "Identity check",
+      "subtitle": "Upload a clear photo of your ID and a selfie, then send the request for review.",
+      "idDoc": "ID photo",
+      "selfie": "Selfie",
+      "choose": "Choose file",
+      "change": "Change file",
+      "submit": "Send for review",
+      "submitting": "Sending…",
+      "sent": "Verification request sent. It is under review.",
+      "needProfile": "Your full name and date of birth must be filled in your profile before you can send this.",
+      "locked": {
+        "pending": "You already have a request under review.",
+        "verified": "Your identity is already verified."
+      },
+      "bothRequired": "Choose both files first."
+    },
+    "history": {
+      "title": "Previous requests",
+      "empty": "No requests yet.",
+      "submittedAt": "Sent {date}",
+      "reason": "Reason: {reason}"
+    },
+    "subStatus": {
+      "pending": "Under review",
+      "verified": "Verified",
+      "rejected": "Rejected"
+    },
+    "errors": {
+      "fileType": "This file type is not allowed. Allowed: JPG, PNG, WebP{pdf}.",
+      "fileSize": "The file is larger than 5 MB.",
+      "upload": "We couldn't upload the file. Try again.",
+      "alreadyVerified": "Your identity is already verified.",
+      "pendingExists": "You already have a request under review.",
+      "profileIncomplete": "Fill in your full name and date of birth in your profile first.",
+      "load": "We couldn't load your verification details."
+    },
+    "selfie": {
+      "open": "Open camera",
+      "retake": "Retake",
+      "capture": "Take photo",
+      "cancel": "Cancel",
+      "chooseFile": "Choose file",
+      "preview": "Camera preview",
+      "captured": "Captured selfie",
+      "problem": {
+        "denied": "Camera access is blocked for this site. Allow it in your browser settings, or choose a file.",
+        "noCamera": "No camera found on this device. Choose a file instead.",
+        "failed": "The camera didn't start. Try again or choose a file.",
+        "unsupported": "This browser can't open the camera directly here. Use your phone camera or choose a file."
+      },
+      "hint": "Keep your face clearly visible with good light."
+    }
+  }
+}
